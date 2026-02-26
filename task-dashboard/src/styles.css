@@ -1,0 +1,47 @@
+:root { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+
+body { margin: 0; font-family: system-ui, Arial, sans-serif; }
+.page { max-width: 1100px; margin: 0 auto; padding: 20px; }
+.header { display: flex; justify-content: space-between; gap: 16px; align-items: flex-start; }
+.muted { opacity: 0.75; }
+
+.grid { display: grid; grid-template-columns: 1fr 1.3fr; gap: 16px; }
+@media (max-width: 900px) { .grid { grid-template-columns: 1fr; } }
+
+.card { border: 1px solid rgba(0,0,0,0.12); border-radius: 12px; padding: 14px; }
+:root[data-theme="dark"] .card { border-color: rgba(255,255,255,0.15); }
+
+.row { display: flex; align-items: center; justify-content: space-between; }
+.row.gap { gap: 8px; }
+.row.wrap { flex-wrap: wrap; }
+.grow { flex: 1; }
+
+.stack { display: grid; gap: 6px; }
+input, select { width: 100%; padding: 10px; border-radius: 10px; border: 1px solid rgba(0,0,0,0.2); }
+:root[data-theme="dark"] input, :root[data-theme="dark"] select { border-color: rgba(255,255,255,0.2); background: transparent; color: inherit; }
+
+.btn { padding: 10px 12px; border-radius: 10px; border: 1px solid rgba(0,0,0,0.2); background: transparent; cursor: pointer; }
+.btn.secondary { opacity: 0.9; }
+.btn.danger { border-color: rgba(255,0,0,0.35); }
+.btn.ghost { border-color: transparent; }
+.btn:disabled { opacity: 0.4; cursor: not-allowed; }
+
+.list { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.item { border: 1px solid rgba(0,0,0,0.12); border-radius: 12px; padding: 12px; display: grid; gap: 10px;
+  transition: transform 180ms ease, opacity 180ms ease;
+}
+.item.done { opacity: 0.7; text-decoration: line-through; }
+:root[data-theme="dark"] .item { border-color: rgba(255,255,255,0.15); }
+
+.badge { padding: 3px 8px; border-radius: 999px; border: 1px solid rgba(0,0,0,0.2); font-size: 12px; }
+.badge.low { opacity: 0.8; }
+.badge.medium { font-weight: 600; }
+.badge.high { border-color: rgba(255,0,0,0.35); font-weight: 700; }
+
+.error { color: #c00; font-size: 13px; }
+.chips { margin-top: 10px; display: flex; gap: 8px; flex-wrap: wrap; }
+.chip { border: 1px solid rgba(0,0,0,0.2); padding: 6px 10px; border-radius: 999px; font-size: 13px; }
+:root[data-theme="dark"] .chip { border-color: rgba(255,255,255,0.2); }
+
+.stats { display: flex; gap: 10px; flex-wrap: wrap; opacity: 0.9; }
